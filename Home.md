@@ -12,7 +12,7 @@
 ### Диаграмма прецедентов использования
 Здесь должна быть UML-диаграмма прецедентов использования...
 ## Структура репозитория
-![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/12b91f7c-145c-4d4c-95b0-36354615b6c4)
+![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/634c73b5-cf52-4d7b-a3c5-a05eae69eb34)
 ### Ветки:
 **main** - последняя рабочая версия проекта<br>
 **current_version** - текущая (тестовая) версия проекта<br>
