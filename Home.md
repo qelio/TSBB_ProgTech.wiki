@@ -5,7 +5,7 @@
 [Балезина Мария](https://github.com/BalezinaMaria)<br>
 [Басенко Каролина](https://github.com/Basenkokarolina)
 ## Документация
-### Предварительная диаграмма классов (UML) клиента и сервера
+### Предварительная диаграмма классов клиента и сервера (UML)
 ![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/a3daf9b6-1fde-40d5-b834-04cd9c98f5d5)
 ### Диаграмма прецедентов использования (UseCase)
 ![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/4031da48-09aa-47ff-b10f-f4beffc41951)
