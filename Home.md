@@ -10,7 +10,7 @@
 ### Диаграмма классов (клиент)
 Здесь должна быть UML-диаграмма классов клиента...
 ### Диаграмма прецедентов использования (UseCase)
-![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/6f74e02e-4519-4240-b73d-0ac18dbb5a54)
+![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/4031da48-09aa-47ff-b10f-f4beffc41951)
 ## Структура репозитория
 ![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/634c73b5-cf52-4d7b-a3c5-a05eae69eb34)
 ### Ветки репозитория:
