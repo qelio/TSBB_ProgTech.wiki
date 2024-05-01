@@ -5,10 +5,8 @@
 [Балезина Мария](https://github.com/BalezinaMaria)<br>
 [Басенко Каролина](https://github.com/Basenkokarolina)
 ## Документация
-### Диаграмма классов (сервер)
-Здесь должна быть UML-диаграмма классов сервера...
-### Диаграмма классов (клиент)
-Здесь должна быть UML-диаграмма классов клиента...
+### Предварительная диаграмма классов (UML) клиента и сервера
+![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/a3daf9b6-1fde-40d5-b834-04cd9c98f5d5)
 ### Диаграмма прецедентов использования (UseCase)
 ![image](https://github.com/qelio/TSBB_ProgTech/assets/94900884/4031da48-09aa-47ff-b10f-f4beffc41951)
 ## Структура репозитория
