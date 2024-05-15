@@ -31,3 +31,15 @@
    _Исполнители: [Басенко Каролина](https://github.com/Basenkokarolina), [Балезина Мария](https://github.com/BalezinaMaria)_
 2. Диаграмма классов клиента и сервера (UML-диаграмма, пред. версия)<br>
    _Исполнители: [Басенко Каролина](https://github.com/Basenkokarolina), [Балезина Мария](https://github.com/BalezinaMaria)_
+### 02.05.2024 - 08.05.2024
+1. Сервер БД в синглтоне <br>
+   _Исполнители: [Самохвалов Вячеслав](https://github.com/qelio)_
+2. Клиент в синглтоне <br>
+   _Исполнители: [Басенко Каролина](https://github.com/Basenkokarolina), [Балезина Мария](https://github.com/BalezinaMaria)_
+### 09.05.2024 - 15.05.2024
+1. Сервер подключение бд полностью работоспособный сервер (авторизация и регистрация работают, заглушки вместо функционала написаны) <br>
+   _Исполнители: [Самохвалов Вячеслав](https://github.com/qelio)_
+2. docker <br>
+   _Исполнители: [Тарасов Степан](https://github.com/0605826)_
+3. Оконный интерфейс <br>
+   _Исполнители: [Басенко Каролина](https://github.com/Basenkokarolina), [Балезина Мария](https://github.com/BalezinaMaria)_
